@@ -1,0 +1,12 @@
+.container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+.site-header { position: sticky; top: 0; z-index: 5; min-height: 76px; padding: 0 4%; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: rgba(248, 252, 255, .95); }
+.logo { font-size: 16px; font-weight: 700; letter-spacing: -.04em; }
+.logo span { color: #4086a9; }
+.site-header nav { display: flex; gap: 30px; font-size: 16px; white-space: nowrap; }
+.site-header nav a:hover, .text-link:hover { color: #4086a9; }
+.section { padding-top: 120px; padding-bottom: 120px; }
+.section h2 { font-size: clamp(2.4rem, 5vw, 4rem); letter-spacing: -.04em; }
+.eyebrow { font-size: 14px; font-weight: 700; letter-spacing: .16em; }
+.site-footer { display: flex; justify-content: space-between; gap: 20px; padding: 30px 4%; color: #627986; font-size: 14px; }
+.scroll-top { position: fixed; right: 24px; bottom: 24px; width: 48px; height: 48px; border: 1px solid #a8cfdf; border-radius: 50%; background: #f8fcff; color: #326e8b; cursor: pointer; font-size: 22px; }
+@media (max-width: 600px) { .container { width: calc(100% - 40px); } .site-header { min-height: 64px; gap: 16px; } .site-header nav { gap: 15px; font-size: 14px; overflow-x: auto; padding: 12px 0; } .section { padding-top: 80px; padding-bottom: 80px; } }
