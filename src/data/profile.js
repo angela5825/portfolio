@@ -3,7 +3,7 @@ export const profile = {
   name: '이승연',
 
   headline: '나만의 경험과 이야기를 소개합니다.',
-  introduction: '관심 분야와 강점을 담아 자기소개를 작성해 주세요.',
+  introduction: '추후 입력',
   email: '',
   github: 'https://github.com/angel5825',
   blog: 'https://cinnamon-rain.tistory.com/',
