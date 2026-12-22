@@ -17,7 +17,7 @@ export default function RunStopDetail({ project }) {
 
       <header className="runstop-hero">
         <div className="runstop-hero-copy">
-          <p className="eyebrow">MAIN PROJECT 02</p>
+          {/* <p className="eyebrow">MAIN PROJECT 02</p> */}
           <h1>RunStop</h1>
           <p className="runstop-lead">나에게 맞는 러닝 코스를 찾는 서비스</p>
           <p className="runstop-hero-description">{project.description}</p>
@@ -52,7 +52,7 @@ export default function RunStopDetail({ project }) {
 
       <section className="runstop-section">
         <div className="runstop-heading"><p className="eyebrow">04</p><h2>나의 역할</h2><h3>사용자의 흐름을 고민하고 화면으로 연결합니다.</h3></div>
-        <div className="runstop-role-card"><span>담당 분야</span><h3>{runstopDetail.role}</h3>{contributions.length ? <ul>{contributions.map((item, i) => <li key={i}>{item}</li>)}</ul> : <p>직접 맡은 화면과 작업 내용은 정리 후 추가할 예정입니다.</p>}</div>
+        <div className="runstop-contributions">{contributions.map((item, index) => <div className="runstop-contribution" key={item.category}><span className="runstop-contribution-number">0{index + 1}</span><div><span className="runstop-contribution-category">{item.category}</span><h3>{item.title}</h3></div><p>{item.description}</p></div>)}</div>
       </section>
 
       <section className="runstop-section">

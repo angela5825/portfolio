@@ -4,7 +4,11 @@ export const runstopDetail = {
   solution: 'RunStop은 러닝 조건을 입력하면 조건에 맞는 코스를 추천하고, 선택한 코스로 달린 뒤 기록까지 확인할 수 있도록 연결합니다.',
   role: '사용자 흐름 설계 · 프론트 UI/UX',
   // 아래 내용은 사실을 확인한 후 직접 채워 주세요. 비어 있으면 준비 중으로 표시됩니다.
-  contributions: [],
+  contributions: [
+    { category: 'PLANNING', title: '서비스 기획', description: '러닝 코스를 찾고 기록을 확인하는 사용자 흐름을 고민하며 서비스 기획에 참여했습니다.' },
+    { category: 'DESIGN', title: '화면 설계', description: 'Figma를 활용해 서비스의 화면과 사용자 경험을 설계했습니다.' },
+    { category: 'FRONTEND', title: '프론트엔드 UI/UX', description: '기획한 사용자 경험을 실제 서비스 화면으로 연결하는 프론트엔드 작업에 참여했습니다.' },
+  ],
   challenge: '',
   result: '',
   reflection: '',

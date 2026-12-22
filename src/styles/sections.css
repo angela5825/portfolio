@@ -141,7 +141,9 @@
 .runstop-cover .runstop-meta dd { color: #fff; }
 .runstop-cover .runstop-github { border: 1px solid var(--runstop-lime); background: transparent; color: var(--runstop-lime); }
 .runstop-cover .runstop-github:hover { background: var(--runstop-lime); color: var(--runstop-navy); }
-.runstop-cover .runstop-hero-art { background: #f4f6f1; }
+.runstop-cover .runstop-hero-art { overflow: visible; background: transparent; }
+.runstop-cover .runstop-hero-art::after { content: ''; position: absolute; bottom: 0; left: 50%; width: 32%; height: 18px; border-radius: 50%; background: #000; filter: blur(16px); opacity: .35; transform: translateX(-50%); }
+.runstop-cover .runstop-hero-art img { z-index: 1; filter: drop-shadow(0 18px 22px rgba(0, 0, 0, .25)); }
 .runstop-detail .runstop-section { border-color: #e2e3e9; }
 .runstop-detail .runstop-heading h2 { color: var(--runstop-navy); }
 .runstop-detail .runstop-heading .eyebrow { color: var(--runstop-navy); display: inline-block; padding: 5px 10px; border-radius: 4px; background: var(--runstop-lime); }
@@ -158,3 +160,11 @@
 .runstop-detail .runstop-screen-grid figcaption span { color: #455070; }
 .runstop-detail .runstop-role-card { border-left: 4px solid var(--runstop-lime); }
 .runstop-detail .runstop-last .runstop-back { color: var(--runstop-navy); }
+.runstop-contributions { border-top: 1px solid #04045e; }
+.runstop-contribution { display: grid; grid-template-columns: 52px minmax(170px, 1fr) 1.5fr; gap: 24px; align-items: start; padding: 32px 0; border-bottom: 1px solid #e2e3e9; }
+.runstop-contribution-number, .runstop-contribution-category { font-size: 12px; font-weight: 700; letter-spacing: .1em; }
+.runstop-contribution-number { color: #737990; }
+.runstop-contribution-category { color: #697087; }
+.runstop-contribution h3 { margin: 8px 0 0; font-size: 21px; }
+.runstop-contribution p { max-width: 520px; margin: 0; color: #4e546a; line-height: 1.8; word-break: keep-all; }
+@media (max-width: 700px) { .runstop-contribution { grid-template-columns: 36px 1fr; gap: 12px; padding: 26px 0; } .runstop-contribution p { grid-column: 2; } }

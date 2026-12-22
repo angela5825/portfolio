@@ -21,6 +21,8 @@ export const projects = [
     description: '거리·경사·주변 시설 등 원하는 조건을 바탕으로 러닝 코스를 추천하고 기록을 확인할 수 있습니다.',
     role: '사용자 흐름 설계 · 프론트 UI/UX',
     team: '5명',
+    date: '2026.08 – 2026.09',
+    languages: ['TypeScript', 'JavaScript', 'Python', 'SQL'],
     stack: [],
     image: `${import.meta.env.BASE_URL}images/projects/runstop/mockup.png`,
     imageStyle: 'mockup',

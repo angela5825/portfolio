@@ -9,7 +9,7 @@ export default function About() {
   ]
 
   return <section id="about" className="section container">
-  <h2>About me</h2>
+  <h2>/About me</h2>
     <div className="about-grid">
       <img className="profile-photo" src={`${import.meta.env.BASE_URL}images/profile.JPG`} alt="프로필 사진" />
       <div className="about-content">
@@ -29,7 +29,7 @@ export default function About() {
             </li>)}</ul>
           </section>
           <section className="about-group about-background">
-            <h3>BACKGROUND</h3>
+            <h3>EDUCATION</h3>
             {profile.education.length ? <ul className="about-background-list">{profile.education.map((item, i) => <li key={i}>{item}</li>)}</ul> : <p className="about-empty">학력과 교육과정을 입력해 주세요.</p>}
           </section>
         </div>

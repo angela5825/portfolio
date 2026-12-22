@@ -4,7 +4,7 @@ import GithubIcon from './GithubIcon.jsx'
 export default function ProjectCard({ project, index }) {
   return <article id={`project-${project.id}`} className={`project-card${project.id === 'runstop' ? ' project-card--runstop' : ''}`}>
     <div className="project-copy">
-      <p className="eyebrow">MAIN PROJECT {String(index + 1).padStart(2, '0')}</p>
+      <p className="eyebrow">{String(index + 1).padStart(2, '0')}</p>
       <h3 className={project.id === 'runstop' ? 'project-title--serif' : undefined}>{project.title}</h3>
       <p>{project.summary}</p>
       {project.description && <p className="project-description">{project.description}</p>}
@@ -12,12 +12,13 @@ export default function ProjectCard({ project, index }) {
         <div><dt>Role</dt><dd>{project.role}</dd></div>
         {project.team && <div><dt>Team</dt><dd>{project.team}</dd></div>}
         {project.date && <div><dt>Date</dt><dd>{project.date}</dd></div>}
+        {project.languages?.length > 0 && <div><dt>언어</dt><dd>{project.languages.join(' · ')}</dd></div>}
         {project.stack?.length > 0 && <div><dt>Stack</dt><dd>{project.stack.join(' · ')}</dd></div>}
       </dl>
       <div className="project-links">
-        {project.detailPending ? <span className="project-pending">상세 페이지 준비 중</span> : <a className="text-link" href={`#/projects/${project.id}`}>프로젝트 자세히 보기 <SquareArrowUpRightExit size={16} aria-hidden="true" /></a>}
+        {project.detailPending ? <span className="project-pending">상세 페이지 준비 중</span> : <a className="text-link" href={`#/projects/${project.id}`}>자세히 보기 <SquareArrowUpRightExit size={16} aria-hidden="true" /></a>}
         {project.github && <a className="text-link" href={project.github} target="_blank" rel="noreferrer">GitHub <GithubIcon /></a>}
-        {project.presentation && <a className="text-link" href={project.presentation} target="_blank" rel="noreferrer">발표 자료 보기 <SquareArrowUpRightExit size={16} aria-hidden="true" /></a>}
+        {project.presentation && <a className="text-link" href={project.presentation} target="_blank" rel="noreferrer">참고 자료 <SquareArrowUpRightExit size={16} aria-hidden="true" /></a>}
       </div>
     </div>
     {project.screens ? <div className="project-screens" aria-label={`${project.title} 주요 화면`}>
