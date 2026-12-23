@@ -53,6 +53,9 @@
 .project-image img { width: 100%; height: 100%; object-fit: cover; }
 .project-image--mockup { position: relative; display: block; height: 380px; min-height: 0; border-radius: 24px; background: #dceff7; }
 .project-image--mockup img { position: absolute; top: 50%; left: 50%; width: auto; max-width: none; height: 140%; object-fit: contain; transform: translate(-50%, -50%); }
+.project-card--runstop .project-image--mockup { overflow: visible; background: transparent; }
+.project-card--runstop .project-image--mockup::after { content: ''; position: absolute; bottom: 0; left: 50%; width: 32%; height: 18px; border-radius: 50%; background: #203746; filter: blur(16px); opacity: .2; transform: translateX(-50%); }
+.project-card--runstop .project-image--mockup img { z-index: 1; height: 155%; }
 .contact { background: #78bad9; color: white; }
 .contact h2 { margin-bottom: 20px; }
 .contact-links { display: flex; gap: 24px; margin-top: 35px; }
@@ -78,6 +81,7 @@
 .runstop-meta div { display: grid; grid-template-columns: 62px 1fr; gap: 12px; margin-top: 12px; }
 .runstop-meta dt { color: #7294a4; font-weight: 700; font-size: 13px; letter-spacing: .1em; }
 .runstop-meta dd { margin: 0; }
+.runstop-hero-links { display: flex; flex-wrap: wrap; gap: 12px; }
 .runstop-github { display: inline-flex; gap: 8px; align-items: center; padding: 12px 18px; border-radius: 50px; background: #285f7d; color: white; font-size: 16px; }
 .runstop-github:hover { background: #174e6b; }
 .runstop-hero-art { height: 440px; position: relative; overflow: hidden; border-radius: 30px; background: #dceff7; }
@@ -92,6 +96,8 @@
 .runstop-overview > div:nth-child(2) { background: #dceff7; }
 .runstop-overview span, .runstop-notes span, .runstop-role-card > span { color: #5794b2; font-size: 13px; font-weight: 700; letter-spacing: .12em; }
 .runstop-overview h3, .runstop-notes h3 { margin: 20px 0 12px; font-size: 19px; }
+.runstop-overview .runstop-overview-title { display: flex; align-items: center; gap: 10px; margin: 0 0 24px; }
+.runstop-overview-title svg { flex: none; color: #384764; }
 .runstop-overview p, .runstop-notes p, .runstop-role-card p { margin: 0; color: #607985; line-height: 1.9; word-break: keep-all; }
 .runstop-flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
 .runstop-flow li { display: flex; flex-direction: column; align-items: flex-start; min-height: 185px; padding: 24px; border: 1px solid #dcecf2; border-radius: 18px; background: white; }
@@ -160,6 +166,25 @@
 .runstop-detail .runstop-screen-grid figcaption span { color: #455070; }
 .runstop-detail .runstop-role-card { border-left: 4px solid var(--runstop-lime); }
 .runstop-detail .runstop-last .runstop-back { color: var(--runstop-navy); }
+.runstop-architecture { overflow-x: auto; padding: 20px; border: 1px solid #d9e5cb; border-radius: 20px; background: #f7faf3; overscroll-behavior-x: contain; }
+.architecture-diagram { display: block; width: 100%; min-width: 760px; height: auto; font-family: 'Paperozi', sans-serif; }
+.arch-server { fill: #fff; stroke: #cddfc0; stroke-width: 2; }
+.arch-compose { fill: #f7faf3; stroke: #d4e4c6; stroke-width: 2; }
+.arch-group { fill: #04045e; font-size: 23px; font-weight: 700; text-anchor: middle; }
+.arch-group-small { font-size: 19px; }
+.arch-node rect { fill: #fff; stroke: #b9d4a5; stroke-width: 2; }
+.arch-node text { fill: #04045e; font-size: 22px; font-weight: 700; text-anchor: middle; }
+.arch-node .arch-subtitle { font-size: 17px; font-weight: 600; }
+.arch-node .arch-detail { font-size: 16px; font-weight: 500; }
+.arch-client rect { fill: #04045e; stroke: #04045e; }
+.arch-client text { fill: #d9ff9c; }
+.arch-service rect { fill: #eff8df; }
+.arch-data rect { fill: #f1f4fc; stroke: #ccd6ed; }
+.arch-model rect { fill: #f8f1fa; stroke: #e1cbe9; }
+.arch-label rect { fill: #fff; stroke: #d4e4c6; stroke-width: 1.5; }
+.arch-label text { fill: #52663e; font-size: 16px; font-weight: 700; text-anchor: middle; }
+.architecture-scroll-hint { display: none; margin: 0 0 12px; color: #626b55; font-size: 14px; }
+@media (max-width: 800px) { .architecture-scroll-hint { display: block; } }
 .runstop-contributions { border-top: 1px solid #04045e; }
 .runstop-contribution { display: grid; grid-template-columns: 52px minmax(170px, 1fr) 1.5fr; gap: 24px; align-items: start; padding: 32px 0; border-bottom: 1px solid #e2e3e9; }
 .runstop-contribution-number, .runstop-contribution-category { font-size: 12px; font-weight: 700; letter-spacing: .1em; }
