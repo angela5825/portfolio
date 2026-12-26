@@ -1,18 +1,15 @@
 // 프로젝트를 추가할 때 id는 영문과 하이픈으로 고유하게 지정해 주세요.
 export const projects = [
   {
-    id: 'jjaiya',
-    title: 'JJAIYA',
-    summary: '프로젝트를 한 문장으로 소개해 주세요.',
-    role: '담당 역할',
-    date: '진행 기간',
-    stack: ['기술 스택'],
+    id: 'saiworld',
+    title: 'SAI_WORLD',
+    summary: '제한된 자원 환경에서 AI 에이전트의 협력과 의사결정을 관찰하는 실험 플랫폼',
+    description: '리더형 특수 에이전트와 실험 참여 구성 기능을 개발하고, 시뮬레이션 규칙과 한국어 출력 품질을 개선했습니다.',
+    role: '멀티에이전트 실험 기능 개발 · 시뮬레이션 품질 개선',
+    date: '', // 진행 기간을 확인한 뒤 입력해 주세요.
+    stack: ['Python', 'FastAPI', 'JavaScript', 'LLM API', 'pytest'],
     image: '', // 예: `${import.meta.env.BASE_URL}images/projects/project-one/thumbnail.webp`
-    overview: '프로젝트를 시작한 배경과 해결하려 한 문제를 적어 주세요.',
-    contribution: '직접 맡은 일과 해결 과정을 적어 주세요.',
-    result: '프로젝트의 결과와 배운 점을 적어 주세요.',
-    github: '',
-    detailPending: true,
+    github: 'https://github.com/moon-light-6/SAI_World',
   },
   {
     id: 'runstop',

@@ -1,14 +1,16 @@
-.hero { min-height: calc(100vh - 76px); display: flex; align-items: center; color: #173e57; background-color: #bce5f5; background-image: linear-gradient(90deg, rgba(236, 250, 255, .82), rgba(236, 250, 255, .38) 65%, rgba(236, 250, 255, .12)), var(--hero-image); background-size: cover; background-position: center; }
+.hero { position: relative; min-height: calc(100vh - 76px); display: flex; align-items: center; color: #fff; background: radial-gradient(ellipse at 85% 5%, #8beadd 0%, transparent 43%), radial-gradient(ellipse at 5% 100%, #8beadd 0%, transparent 46%), radial-gradient(ellipse at 90% 85%, #5688c9 0%, transparent 48%), radial-gradient(ellipse at 15% 20%, #8ccde9 0%, transparent 50%), #c3eef1; }
+.hero-cross { position: absolute; right: 4%; bottom: 32px; color: #fff; font-size: 24px; font-weight: 300; line-height: 1; }
 .hero-content { padding-top: 90px; padding-bottom: 90px; }
 .hero h1 { max-width: 800px; margin: 36px 0; font-size: clamp(2.7rem, 7vw, 6rem); font-weight: 400; line-height: 1.25; letter-spacing: -.06em; word-break: keep-all; }
 .hero-link { display: inline-block; margin-top: 55px; border-bottom: 1px solid currentColor; padding-bottom: 7px; }
+.about-section { background: radial-gradient(ellipse at 0% 15%, rgba(139, 234, 221, .35), transparent 42%), radial-gradient(ellipse at 100% 90%, rgba(140, 205, 233, .4), transparent 46%), #effafa; }
 .about-grid { display: grid; grid-template-columns: minmax(220px, .8fr) 1.2fr; column-gap: 9%; row-gap: 38px; align-items: center; margin-top: 55px; }
 .about-content { display: contents; }
 .about-grid .profile-photo { grid-column: 1; grid-row: 2; }
 .profile-placeholder { min-height: 350px; display: grid; place-items: center; background: #dfF2f9; color: #5a8ca2; letter-spacing: .15em; font-size: 12px; }
 .about-intro { grid-column: 2; grid-row: 1; margin-bottom: 0; line-height: 1.9; color: #5b7481; }
 .about-details { grid-column: 2; grid-row: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 48px; }
-.about-group h3 { margin-bottom: 20px; color: #4086a9; font-family: 'Morally Serif', 'Paperozi', sans-serif; font-size: clamp(1.35rem, 2.3vw, 1.8rem); font-weight: 400; }
+.about-group h3 { margin-bottom: 20px; color: inherit; font-family: 'Morally Serif', 'Paperozi', sans-serif; font-size: clamp(1.35rem, 2.3vw, 1.8rem); font-weight: 400; }
 .about-info { margin: 0; }
 .about-info div { display: grid; grid-template-columns: 50px 1fr; gap: 12px; margin-bottom: 12px; }
 .about-info dt { font-weight: 700; }
@@ -17,14 +19,14 @@
 .about-links a, .about-links span { display: inline-flex; align-items: center; gap: 8px; }
 .about-links small { color: #718b98; font-size: 12px; }
 .about-background-list { margin-left: 5px; }
-.about-background-list li { position: relative; padding: 0 0 22px 24px; border-left: 1px solid #b8dce9; }
+.about-background-list li { position: relative; padding: 0 0 22px 24px; border-left: 1px solid #9fdedc; }
 .about-background-list li:last-child { padding-bottom: 0; border-left-color: transparent; }
-.about-background-list li::before { position: absolute; top: .7em; left: -5px; width: 9px; height: 9px; border-radius: 50%; background: #78bad9; content: ''; }
+.about-background-list li::before { position: absolute; top: .7em; left: -5px; width: 9px; height: 9px; border-radius: 50%; background: #5688c9; content: ''; }
 .about-links a:hover { color: #4086a9; }
 .about-empty { color: #718b98; line-height: 1.7; }
 .about-background { grid-column: 1 / -1; }
 .section h2, .detail h1 { font-family: 'Morally Serif', 'Paperozi', sans-serif; font-weight: 400; }
-.projects-section { background: #edf7fb; }
+.projects-section { background: radial-gradient(ellipse at 100% 5%, rgba(139, 234, 221, .26), transparent 35%), radial-gradient(ellipse at 0% 65%, rgba(140, 205, 233, .3), transparent 40%), #eaf8f8; }
 .project-card { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: center; padding: 65px 0; border-top: 1px solid #cfE4ec; scroll-margin-top: 88px; }
 .project-card h3 { margin: 24px 0 14px; font-size: clamp(2rem, 4vw, 3.5rem); }
 .project-card .project-title--serif { font-family: 'Morally Serif', 'Paperozi', sans-serif; font-weight: 400; }
@@ -51,12 +53,19 @@
 .project-screens figcaption { margin-top: 12px; color: #567b8e; font-size: 12px; font-weight: 500; }
 .project-image { min-height: 300px; display: grid; place-items: center; overflow: hidden; background: #cfeaf4; color: #5a8ca2; font-size: 12px; letter-spacing: .15em; }
 .project-image img { width: 100%; height: 100%; object-fit: cover; }
+.project-card--saiworld .project-image { min-height: 390px; border-radius: 24px; color: #fff; background: radial-gradient(ellipse at 85% 4%, #8beadd 0%, transparent 42%), radial-gradient(ellipse at 8% 100%, #8beadd 0%, transparent 44%), radial-gradient(ellipse at 83% 82%, #5688c9 0%, transparent 46%), radial-gradient(ellipse at 18% 30%, #8ccde9 0%, transparent 48%), #bceaf1; }
+.saiworld-art { width: 100%; min-height: 390px; display: flex; flex-direction: column; justify-content: space-between; padding: 32px; text-align: left; }
+.saiworld-art-label, .saiworld-art-footer { font-size: 11px; font-weight: 600; letter-spacing: .16em; }
+.saiworld-art-title { font-family: 'Morally Serif', 'Paperozi', serif; font-size: clamp(3.8rem, 7vw, 6.5rem); line-height: .88; letter-spacing: -.04em; }
+.saiworld-art-dot { color: #e8fbfa; }
+.saiworld-art-footer { display: flex; justify-content: space-between; align-items: center; }
+.saiworld-art-footer span { font-size: 22px; font-weight: 300; line-height: 1; }
 .project-image--mockup { position: relative; display: block; height: 380px; min-height: 0; border-radius: 24px; background: #dceff7; }
 .project-image--mockup img { position: absolute; top: 50%; left: 50%; width: auto; max-width: none; height: 140%; object-fit: contain; transform: translate(-50%, -50%); }
 .project-card--runstop .project-image--mockup { overflow: visible; background: transparent; }
 .project-card--runstop .project-image--mockup::after { content: ''; position: absolute; bottom: 0; left: 50%; width: 32%; height: 18px; border-radius: 50%; background: #203746; filter: blur(16px); opacity: .2; transform: translateX(-50%); }
 .project-card--runstop .project-image--mockup img { z-index: 1; height: 155%; }
-.contact { background: #78bad9; color: white; }
+.contact { background: radial-gradient(ellipse at 90% 15%, #8beadd, transparent 50%), radial-gradient(ellipse at 15% 100%, #5688c9, transparent 55%), #8ccde9; color: #fff; }
 .contact h2 { margin-bottom: 20px; }
 .contact-links { display: flex; gap: 24px; margin-top: 35px; }
 .contact-github { display: inline-flex; align-items: center; gap: 6px; }

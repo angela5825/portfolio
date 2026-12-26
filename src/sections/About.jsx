@@ -8,7 +8,7 @@ export default function About() {
     ['Blog', profile.blog],
   ]
 
-  return <section id="about" className="section container">
+  return <section id="about" className="section about-section"><div className="container">
   <h2>/About me</h2>
     <div className="about-grid">
       <img className="profile-photo" src={`${import.meta.env.BASE_URL}images/profile.JPG`} alt="프로필 사진" />
@@ -35,5 +35,5 @@ export default function About() {
         </div>
       </div>
     </div>
-  </section>
+  </div></section>
 }

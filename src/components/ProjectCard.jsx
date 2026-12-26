@@ -2,7 +2,7 @@ import { SquareArrowUpRightExit } from 'lucide-react'
 import GithubIcon from './GithubIcon.jsx'
 
 export default function ProjectCard({ project, index }) {
-  return <article id={`project-${project.id}`} className={`project-card${project.id === 'runstop' ? ' project-card--runstop' : ''}`}>
+  return <article id={`project-${project.id}`} className={`project-card project-card--${project.id}`}>
     <div className="project-copy">
       <p className="eyebrow">{String(index + 1).padStart(2, '0')}</p>
       <h3 className={project.id === 'runstop' ? 'project-title--serif' : undefined}>{project.title}</h3>
@@ -23,6 +23,6 @@ export default function ProjectCard({ project, index }) {
     </div>
     {project.screens ? <div className="project-screens" aria-label={`${project.title} 주요 화면`}>
       {project.screens.map((screen) => <figure key={screen.src}><img src={screen.src} alt={screen.alt} loading="lazy" /><figcaption>{screen.label}</figcaption></figure>)}
-    </div> : <div className={`project-image${project.imageStyle === 'mockup' ? ' project-image--mockup' : ''}`}>{project.image ? <img src={project.image} alt={`${project.title} 앱 화면 목업`} /> : <span>PROJECT IMAGE</span>}</div>}
+    </div> : <div className={`project-image${project.imageStyle === 'mockup' ? ' project-image--mockup' : ''}`}>{project.image ? <img src={project.image} alt={`${project.title} 앱 화면 목업`} /> : project.id === 'saiworld' ? <div className="saiworld-art" aria-hidden="true"><span className="saiworld-art-label">MULTI-AGENT SIMULATION</span><span className="saiworld-art-title">SAI<br />WORLD<span className="saiworld-art-dot">.</span></span><span className="saiworld-art-footer">A WORLD OF AGENTS <span>+</span></span></div> : <span>PROJECT IMAGE</span>}</div>}
   </article>
 }

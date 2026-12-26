@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 
 const links = [
   { id: 'about', label: 'About' },
-  { id: 'project-jjaiya', label: 'JJAIYA' },
+  { id: 'project-saiworld', label: 'SAIWORLD' },
   { id: 'project-runstop', label: 'RunStop' },
   { id: 'project-alibi', label: 'Alibi' },
   { id: 'contact', label: 'Contact' },
