@@ -53,7 +53,8 @@
 .project-screens figcaption { margin-top: 12px; color: #567b8e; font-size: 12px; font-weight: 500; }
 .project-image { min-height: 300px; display: grid; place-items: center; overflow: hidden; background: #cfeaf4; color: #5a8ca2; font-size: 12px; letter-spacing: .15em; }
 .project-image img { width: 100%; height: 100%; object-fit: cover; }
-.project-card--saiworld .project-image { min-height: 390px; border-radius: 24px; color: #fff; background: radial-gradient(ellipse at 85% 4%, #8beadd 0%, transparent 42%), radial-gradient(ellipse at 8% 100%, #8beadd 0%, transparent 44%), radial-gradient(ellipse at 83% 82%, #5688c9 0%, transparent 46%), radial-gradient(ellipse at 18% 30%, #8ccde9 0%, transparent 48%), #bceaf1; }
+.project-card--saiworld .project-image { min-height: 390px; background: transparent; }
+.project-card--saiworld .project-image img { height: auto; object-fit: contain; }
 .saiworld-art { width: 100%; min-height: 390px; display: flex; flex-direction: column; justify-content: space-between; padding: 32px; text-align: left; }
 .saiworld-art-label, .saiworld-art-footer { font-size: 11px; font-weight: 600; letter-spacing: .16em; }
 .saiworld-art-title { font-family: 'Morally Serif', 'Paperozi', serif; font-size: clamp(3.8rem, 7vw, 6.5rem); line-height: .88; letter-spacing: -.04em; }

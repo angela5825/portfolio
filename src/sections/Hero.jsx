@@ -8,6 +8,6 @@ export default function Hero() {
       <p>{profile.name}의 포트폴리오</p>
       <a className="hero-link" href="#about">더 알아보기 ↓</a>
     </div>
-    <span className="hero-cross" aria-hidden="true">+</span>
+    {/* <span className="hero-cross" aria-hidden="true">+</span> */}
   </section>
 }

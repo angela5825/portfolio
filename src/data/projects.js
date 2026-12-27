@@ -8,7 +8,8 @@ export const projects = [
     role: '멀티에이전트 실험 기능 개발 · 시뮬레이션 품질 개선',
     date: '', // 진행 기간을 확인한 뒤 입력해 주세요.
     stack: ['Python', 'FastAPI', 'JavaScript', 'LLM API', 'pytest'],
-    image: '', // 예: `${import.meta.env.BASE_URL}images/projects/project-one/thumbnail.webp`
+    image: `${import.meta.env.BASE_URL}images/projects/saiworld/island.png`,
+    imageAlt: '식량, 식수, 자원과 AI 에이전트가 연결된 섬 일러스트',
     github: 'https://github.com/moon-light-6/SAI_World',
   },
   {

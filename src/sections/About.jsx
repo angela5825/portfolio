@@ -9,7 +9,7 @@ export default function About() {
   ]
 
   return <section id="about" className="section about-section"><div className="container">
-  <h2>/About me</h2>
+  <h2>About me</h2>
     <div className="about-grid">
       <img className="profile-photo" src={`${import.meta.env.BASE_URL}images/profile.JPG`} alt="프로필 사진" />
       <div className="about-content">
