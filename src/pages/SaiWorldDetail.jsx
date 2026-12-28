@@ -66,8 +66,8 @@ export default function SaiWorldDetail({ project }) {
           <p>나아가 여러 AI 에이전트가 역할을 나누고 협력하여 <mark>사용자의 목표를 수행하는 서비스</mark>를 설계할 때 고려할 점을 탐색하고자 했습니다.</p>
         </div>
         <div className="sai-research-cards">
-          <div><h4>모델별 목표 달성</h4><p>AI 모델별 생존 결과는 어떻게 나타나는가?</p></div>
-          <div><h4>에이전트 간 협력</h4><p>두 사회에서 어떤 협력 양상을 보이는가?</p></div>
+          <div><span className="sai-research-number">01</span><h4>모델별 목표 달성</h4><p>AI 모델별 생존 결과는 어떻게 나타나는가?</p></div>
+          <div><span className="sai-research-number">02</span><h4>에이전트 간 협력</h4><p>두 사회에서 어떤 협력 양상을 보이는가?</p></div>
         </div>
       </section>
       <section className="sai-section sai-environment">
@@ -90,7 +90,7 @@ export default function SaiWorldDetail({ project }) {
               <tr><th scope="row">공통 환경</th><td colSpan="2" className="sai-comparison-common">하루 2턴 · 기본 최대 30일(60턴) · 동일한 생존 규칙</td></tr>
               <tr><th scope="row">에이전트 구성</th><td>고정 조직 역할 없음</td><td>리더 1명 · 반장 4명 · 일꾼 8명</td></tr>
               <tr><th scope="row">역할 배정</th><td>고정 역할을 배정하지 않음</td><td>리더·반장은 사전 지정됨, 일꾼의 부서는 리더가 배정</td></tr>
-              <tr><th scope="row">의사결정</th><td>각자 자율적으로 결정</td><td>일꾼이 반장에게 보고 ▶︎ 반장이 취합해 리더에게 전달 ▶︎ 리더가 작업・휴식과 자원 분배를 결정</td></tr>
+              <tr><th scope="row">의사결정</th><td>각자 자율적으로 결정</td><td>일꾼이 반장에게 보고 ▶︎ 반장이 취합해 리더에게 전달 <br></br>▶︎ 리더가 작업・휴식과 자원 분배를 결정</td></tr>
               <tr><th scope="row">자원 관리</th><td>개인 관리, 공동 창고와 거래 선택</td><td>생산 자원 절반은 창고에 보관(홀수 잔여분은 개인 보유), 리더가 창고 자원 분배</td></tr>
               <tr><th scope="row">시설 건설</th><td>각자 건설·업그레이드 선택</td><td>담당 부서 반장이 수행</td></tr>
             </tbody>
@@ -168,7 +168,7 @@ export default function SaiWorldDetail({ project }) {
                   <div><dt>기억하는 정보</dt><dd>이전 판 소감 · 사망 턴과 원인 · 타살 가해자 · 누적된 이전 판의 기억</dd></div>
                   <div><dt>기억하지 않는 정보</dt><dd>전체 대화·행동 로그 · 개인 메모 전체 · 조사 지식 전체</dd></div>
                 </dl>
-                <p className="sai-regression-note">기억을 활용하는 방식은 에이전트마다 다릅니다.</p>
+                {/* <p className="sai-regression-note">기억을 활용하는 방식은 에이전트마다 다릅니다.</p> */}
                 <h5>회귀 전후 생존 결과</h5>
                 <div className="sai-detail-table-wrap"><table className="sai-detail-table sai-regression-table">
                   <thead><tr><th scope="col">모델</th><th scope="col">이전 실험</th><th scope="col">회귀 실험</th></tr></thead>
@@ -229,15 +229,14 @@ export default function SaiWorldDetail({ project }) {
               <div className="sai-result-details-body">
                 <p className="sai-worker-note"><Info size={19} aria-hidden="true" /><span>일꾼 모델은 비용과 생존 능력을 함께 고려해 가성비가 좋다고 판단한 GPT로 고정했습니다.</span></p>
                 <div className="sai-detail-heading"><h4>리더 모델별 60턴 도달 결과</h4><span /></div>
-                <p>반장 네 모델과 GPT 일꾼을 고정하고 리더 모델별로 9회 비교했습니다.</p>
+                <p>반장 네 모델과 GPT 일꾼을 고정하고 리더 모델별로 9회 60턴 도달율을 비교했습니다.</p>
                 <div className="sai-leader-results">
                   <div><ModelName name="DeepSeek" /><span className="sai-progress"><i style={{ width: '100%' }} /></span><strong>9 / 9회 · 100%</strong></div>
                   <div><ModelName name="GPT" /><span className="sai-progress"><i style={{ width: '66.7%' }} /></span><strong>6 / 9회 · 66.7%</strong></div>
                   <div><ModelName name="Gemini" /><span className="sai-progress"><i style={{ width: '0%' }} /></span><strong>0 / 9회 · 0%</strong></div>
-                  <div><ModelName name="Claude" /><span className="sai-unconfirmed">수치 확인 중</span></div>
+                  <div><ModelName name="Claude" /><span className="sai-progress"><i style={{ width: '0%' }} /></span><strong>0 / 9회 · 0%</strong></div>
                 </div>
-                <p className="sai-worker-note"><Info size={19} aria-hidden="true" /><span>Claude 리더 수치는 자료 간 차이가 있어 확인이 필요합니다.</span></p>
-                <p className="sai-detail-caption">60턴 도달은 실험 진행 기간이며, 전원 생존을 뜻하지 않습니다.</p>
+                {/* <p className="sai-detail-caption">60턴 도달은 실험 진행 기간이며, 전원 생존을 뜻하지 않습니다.</p> */}
                 <div className="sai-detail-heading sai-chief-heading"><h4>반장 구성별 전원 생존 결과</h4><span /></div>
                 <p>DeepSeek 리더와 GPT 일꾼을 고정하고, 각 반장 구성으로 3회씩 실험했습니다. (13명 · seed 1)</p>
                 <div className="sai-chief-results">
@@ -259,7 +258,7 @@ export default function SaiWorldDetail({ project }) {
           </div>
         </div>
       </section>
-      <section className="sai-section"><div className="sai-heading"><p className="eyebrow">04 / MY CONTRIBUTION</p><h2>내가 맡은 일</h2><p>멀티에이전트 실험 기능을 개발하고 시뮬레이션의 일관성과 출력 품질을 개선했습니다.</p></div><div className="sai-contributions">{contributions.map(item => <article className="sai-contribution" key={item.number}><span className="sai-number">{item.number}</span><div><span className="sai-label">{item.label}</span><h3>{item.title}</h3><p>{item.text}</p></div></article>)}</div></section>
+      <section className="sai-section"><div className="sai-heading"><p className="eyebrow">04 / MY CONTRIBUTION</p><h2>내가 맡은 일- 수정예정</h2><p>멀티에이전트 실험 기능을 개발하고 시뮬레이션의 일관성과 출력 품질을 개선했습니다.</p></div><div className="sai-contributions">{contributions.map(item => <article className="sai-contribution" key={item.number}><span className="sai-number">{item.number}</span><div><span className="sai-label">{item.label}</span><h3>{item.title}</h3><p>{item.text}</p></div></article>)}</div></section>
     </div>
   </article>
 }

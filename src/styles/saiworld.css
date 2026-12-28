@@ -314,3 +314,14 @@
 .sai-chief-results > div:last-child b { color: #2368b7; background: #e0efff; }
 .sai-chief-highlight { margin-top: 25px !important; padding: 16px 20px; background: #edf7ff; border-radius: 8px; font-weight: 700; }
 @media (max-width: 700px) { .sai-selected-models { grid-template-columns: 1fr; } .sai-selected-models > div + div { border-left: 0; border-top: 1px solid #c7dfff; } .sai-leader-results > div { grid-template-columns: 100px minmax(0, 1fr); gap: 10px; } .sai-leader-results strong { grid-column: 2; } }
+
+.sai-comparison th, .sai-comparison td, .sai-comparison tbody th { text-align: center; vertical-align: middle; }
+
+.sai-research-cards { gap: 0; margin-top: 55px; }
+.sai-research-cards > div { padding: 0 40px; border: 0; border-radius: 0; }
+.sai-research-cards > div:first-child { padding-left: 0; }
+.sai-research-cards > div + div { border-left: 1px solid #d9e2e8; }
+.sai-research-cards > div::before { content: none; }
+.sai-research-number { display: block; margin-bottom: 10px; color: #6bd2c7; font-size: 1.15rem; font-weight: 700; }
+.sai-research-cards h4 { margin-bottom: 10px; }
+@media (max-width: 700px) { .sai-research-cards { gap: 0; } .sai-research-cards > div, .sai-research-cards > div:first-child { padding: 22px 0; } .sai-research-cards > div + div { border-left: 0; border-top: 1px solid #d9e2e8; } }
