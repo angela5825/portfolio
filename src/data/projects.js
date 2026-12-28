@@ -4,8 +4,8 @@ export const projects = [
     id: 'saiworld',
     title: 'SAI_WORLD',
     summary: '제한된 자원 환경에서 AI 에이전트의 협력과 의사결정을 관찰하는 실험 플랫폼',
-    description: '리더형 특수 에이전트와 실험 참여 구성 기능을 개발하고, 시뮬레이션 규칙과 한국어 출력 품질을 개선했습니다.',
-    role: '멀티에이전트 실험 기능 개발 · 시뮬레이션 품질 개선',
+    description: '수정',
+    role: '수정',
     date: '', // 진행 기간을 확인한 뒤 입력해 주세요.
     stack: ['Python', 'FastAPI', 'JavaScript', 'LLM API', 'pytest'],
     image: `${import.meta.env.BASE_URL}images/projects/saiworld/island.png`,
