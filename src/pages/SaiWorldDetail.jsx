@@ -30,7 +30,7 @@ export default function SaiWorldDetail({ project }) {
 
   useEffect(() => {
     if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const targets = detailRef.current.querySelectorAll('.sai-research-heading, .sai-research > h3, .sai-research-copy, .sai-research-cards > div, .sai-environment-intro, .sai-environment-island, .sai-environment-card, .sai-comparison > h3, .sai-comparison > p, .sai-comparison-scroll, .sai-models > h3, .sai-models > p, .sai-model-card, .sai-observations > h3, .sai-observations > h4, .sai-observations > p, .sai-observation-grid article, .sai-result-summary > h3, .sai-result-intro, .sai-result-grid article, .sai-result-note, .sai-society-transition, .sai-vertical-heading, .sai-vertical-result > h4, .sai-vertical-result > p, .sai-selected-models > div, .sai-heading, .sai-contribution, .sai-feature-copy, .sai-last > p')
+    const targets = detailRef.current.querySelectorAll('.sai-research-heading, .sai-research > h3, .sai-research-copy, .sai-research-cards > div, .sai-environment-intro, .sai-environment-island, .sai-environment-card, .sai-comparison > h3, .sai-comparison > p, .sai-comparison-scroll, .sai-models > h3, .sai-models > p, .sai-model-card, .sai-observations > h3, .sai-observations > h4, .sai-observations > p, .sai-observation-grid article, .sai-result-summary > h3, .sai-result-intro, .sai-result-grid article, .sai-result-note, .sai-society-transition, .sai-vertical-heading, .sai-vertical-result > h4, .sai-vertical-result > p, .sai-selected-models > div, .sai-heading, .sai-contribution')
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -260,8 +260,6 @@ export default function SaiWorldDetail({ project }) {
         </div>
       </section>
       <section className="sai-section"><div className="sai-heading"><p className="eyebrow">04 / MY CONTRIBUTION</p><h2>내가 맡은 일</h2><p>멀티에이전트 실험 기능을 개발하고 시뮬레이션의 일관성과 출력 품질을 개선했습니다.</p></div><div className="sai-contributions">{contributions.map(item => <article className="sai-contribution" key={item.number}><span className="sai-number">{item.number}</span><div><span className="sai-label">{item.label}</span><h3>{item.title}</h3><p>{item.text}</p></div></article>)}</div></section>
-      <section className="sai-section sai-feature"><div className="sai-heading"><p className="eyebrow">05 / FEATURE SPOTLIGHT</p><h2>협력을 제안하는<br />리더형 에이전트</h2></div><div className="sai-feature-copy"><p className="sai-large">통제하는 리더가 아닌,<br />함께 생존을 고민하는 주민</p><p>리더형 에이전트는 제한된 정보 안에서 자신의 생존뿐 아니라 다른 주민의 생존도 고려합니다. 다른 에이전트를 강제로 움직이기보다 대화와 협상을 통해 협력을 제안하도록 행동 지침을 구성했습니다.</p><div className="sai-tags"><span>생존</span><span>대화와 협상</span><span>협력 제안</span></div></div></section>
-      <section className="sai-section sai-last"><div className="sai-heading"><p className="eyebrow">06 / EXPERIMENT LOG</p><h2>실험 과정의 기록</h2></div><p>실험 설정과 사건, 에이전트 관측, 난수, 요약 등을 로그로 기록했습니다. 이를 통해 실행 과정을 살펴보고 결과를 확인할 수 있습니다.</p><a className="sai-back" href="./#project-saiworld"><ArrowLeft size={17} aria-hidden="true" /> 프로젝트 목록으로 돌아가기</a></section>
     </div>
   </article>
 }
