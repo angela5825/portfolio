@@ -6,7 +6,7 @@ export default function Contact() {
     <h2>Contact</h2><p>방문해 주셔서 감사합니다.</p>
     {(profile.email || profile.phone) && <div className="contact-details">
       {profile.email && <a href={`mailto:${profile.email}`}><Mail size={22} aria-hidden="true" /><strong>{profile.email}</strong></a>}
-      {profile.phone && <a href={`tel:${profile.phone.replace(/[^+\d]/g, '')}`}><Phone size={22} aria-hidden="true" /><strong>{profile.phone}</strong></a>}
+      {/* {profile.phone && <a href={`tel:${profile.phone.replace(/[^+\d]/g, '')}`}><Phone size={22} aria-hidden="true" /><strong>{profile.phone}</strong></a>} */}
     </div>}
   </div></section>
 }
