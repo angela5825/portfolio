@@ -4,7 +4,8 @@ export const profile = {
 
   headline: '나만의 경험과 이야기를 소개합니다.',
   introduction: '추후 입력',
-  email: '',
+  email: '99yoolee@naver.com', // 이메일 주소 입력
+  phone: '010-6357-5825', // 전화번호 입력
   github: 'https://github.com/angel5825',
   blog: 'https://cinnamon-rain.tistory.com/',
   experience: [],
